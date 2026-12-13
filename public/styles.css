@@ -170,6 +170,9 @@ button.bricka.val.fel { border-color: var(--fel); animation: skaka .3s ease; }
   .rad[data-n="6"] { --tw: min(10vh, 10vw, 68px); }
   .svar[data-n="4"] { --two: min(15vh, 20.5vw, 100px); }
   .sk-laroplan { font-size: 12px; }
+  /* keep Kotten and the rule text clear of the home button's corner */
+  .fragarad { padding-left: 72px; }
+  #kotten .kotten-svg { width: 56px; }
 }
 @media (max-height: 520px) {
   :root { --tw: min(19vh, 11vw, 96px); --two: min(26vh, 18vw, 110px); }

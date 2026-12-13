@@ -7,10 +7,7 @@ window.__ROST = window.__ROST || {
   "Ett mer varje gång.": "ett_mer",
   "Ett mindre varje gång.": "ett_mindre",
   "Två mer varje gång.": "tvaa_mer",
-  "Två mindre varje gång.": "tvaa_mindre",
-  "Färgen byts varannan gång.": "om_farger",
-  "Formerna byts varannan gång.": "om_former",
-  "Två lika, sedan två nya.": "aa_bb",
+  "Två mindre varje gång.": "tvaa_mindre", "Färgerna turas om.": "29efef3285", "Formerna turas om.": "977004144c", "Två av varje färg, om och om igen.": "a4b76e4ae6",
   "Nivå ett klar! Nu blir raderna svårare.": "niva1_klar",
   "Nivå två klar! Nu kommer längre rader.": "niva2_klar",
   "Alla luckor är fyllda! Visa stjärnorna hemma!": "slut"

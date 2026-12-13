@@ -18,9 +18,9 @@
     ett_mindre: "Ett mindre varje gång.",
     tvaa_mer: "Två mer varje gång.",
     tvaa_mindre: "Två mindre varje gång.",
-    om_farger: "Färgen byts varannan gång.",
-    om_former: "Formerna byts varannan gång.",
-    aa_bb: "Två lika, sedan två nya."
+    om_farger: "Färgerna turas om.",
+    om_former: "Formerna turas om.",
+    aa_bb: "Två av varje färg, om och om igen."
   };
 
   /* Regelplan per nivå: [regel, längd] – ordningen är fast så att
@@ -79,7 +79,7 @@
       var fA = FARGER[Math.floor(rng() * FARGER.length)];
       var fB = FARGER[(Math.floor(rng() * (FARGER.length - 1)) + 1 + FARGER.indexOf(fA)) % FARGER.length];
       var fo = FORMER[Math.floor(rng() * FORMER.length)];
-      for (i = 0; i < langd; i++) rad.push({ form: fo, antal: 1, farg: i < 2 ? fA : fB });
+      for (i = 0; i < langd; i++) rad.push({ form: fo, antal: 1, farg: Math.floor(i / 2) % 2 ? fB : fA }); /* A A B B A */
     }
     return rad;
   }

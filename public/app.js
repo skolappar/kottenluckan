@@ -90,7 +90,7 @@
   /* Ett antal lika stora former i ett rutnät inuti brickan. */
   function brickaInnehall(b) {
     var n = Math.max(1, Math.min(window.LUCKA.MAX_ANTAL, b.antal));
-    var kol = n <= 4 ? 2 : Math.ceil(n / 3);
+    var kol = n === 1 ? 1 : n <= 4 ? 2 : Math.ceil(n / 3);
     var rader = Math.ceil(n / kol);
     var h = '<div class="former" style="--kol:' + kol + ';--rader:' + rader + '">';
     for (var i = 0; i < n; i++) h += '<span class="cell">' + formSvgFarg(b.form, b.farg) + '</span>';
@@ -223,7 +223,7 @@
       window.__rostNar(function () {
         if (S.idx !== nr || S.lista !== lista || S.skarm !== "spel") return;
         if (S.idx >= PER_NIVA) nivaKlar();
-        else { S.fel = 0; S.lastFel = null; S.visaRatt = false; kottenByt("glad"); rita(); }
+        else { S.fel = 0; S.lastFel = null; S.visaRatt = false; kottenByt("glad"); fragaEl.textContent = FRAGETEXT; rita(); }
       });
     }, ms);
   }
