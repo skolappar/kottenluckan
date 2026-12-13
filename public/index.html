@@ -12,8 +12,8 @@
   <link rel="apple-touch-icon" href="apple-touch-icon.png">
   <meta name="apple-mobile-web-app-capable" content="yes">
   <meta name="apple-mobile-web-app-status-bar-style" content="default">
-  <meta name="skolappar:version" content="3">
-  <meta name="skolappar:updated" content="2026-12-10">
+  <meta name="skolappar:version" content="4">
+  <meta name="skolappar:updated" content="2026-12-13">
   <link rel="stylesheet" href="styles.css">
   <script src="https://www.skolappar.org/kotten.js" defer></script>
   <!-- Found and shared (www.skolappar.org/bygg, section hittas) -->
@@ -46,7 +46,7 @@
         form byts varannan gång eller upprepas två gånger. Frågeknappen läser frågan igen; efter två
         försök visas regeln och luckan pulserar – svaret kostar inget.</p>
         <p>Källa: Skolverket, Lgr22 (kursplan i matematik, årskurs 1–3). Röst: OmniVoice · CC BY-NC.
-        Version 3 · uppdaterad 2026-12-10.</p>
+        Version 4 · uppdaterad 2026-12-13.</p>
         <p class="skolappar-lank"><a href="https://www.skolappar.org/app/kottenluckan" target="_top">Mer om appen på Skolappar</a></p>
       </details>
     </div>
@@ -55,7 +55,6 @@
   <div id="spel" hidden>
     <header class="hud">
       <div class="hud-vanster"><div class="prickar" id="prickar"></div></div>
-      <div class="hud-mitten" id="kotten"></div>
       <div class="hud-hoger">
         <span class="stjarnor" id="stjarnor"></span>
         <button class="ikon-knapp" id="hjalp" aria-label="Upprepa frågan">
@@ -66,7 +65,7 @@
         </button>
       </div>
     </header>
-    <p class="fraga" id="fraga" aria-live="polite"></p>
+    <div class="fragarad"><div id="kotten" aria-hidden="true"></div><p class="fraga" id="fraga" aria-live="polite"></p></div>
     <div class="brada"><div class="rad" id="rad"></div></div>
     <div class="svar" id="svar"></div>
   </div>
